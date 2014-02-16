@@ -1,0 +1,12 @@
+.depend
+*.aux
+*.bbl
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.log
+*.pdf
+*.ps
+submission/
+useful/
