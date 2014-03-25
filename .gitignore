@@ -1,13 +1,23 @@
-.~lock.*
-.depend
+# LaTeX files
 *.aux
 *.bbl
 *.blg
 *.dvi
-*.fdb_latexmk
 *.fls
 *.log
 *.pdf
 *.ps
+
+# latexmk files
+.depend
+*.fdb_latexmk
+
+# LibreOffice backup files
+.~lock.*
+
+# Auto-generated data files
+~*.csv
+
+# Directories
 submission/
 useful/
