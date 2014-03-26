@@ -6,7 +6,7 @@
 
 # Filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
-AP_DATA = "../data/Ap.csv"
+PH_DATA = "../data/physical-properties.csv"
 CD_DATA = "../data/~Cd-quasi-stiff.csv"
 
 TMP = "tmp.dat"
@@ -39,7 +39,7 @@ stats CD_DATA index 1 u 2 name "POPULUS_CD" nooutput
 stats CD_DATA index 2 u 2 name "SALIX_CD" nooutput
 
 # Projected area
-Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2}' %s | sed 's/NULL/NaN/'", S, AP_DATA)))
+Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
 
 # Calculate model error
 set table RESULTS
@@ -64,7 +64,7 @@ stats CD_DATA index 1 u 3 name "POPULUS_CD" nooutput
 stats CD_DATA index 2 u 3 name "SALIX_CD" nooutput
 
 # Projected area
-Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $8}' %s | sed 's/NULL/NaN/'", S, AP_DATA)))
+Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
 
 # Calculate model error
 set table RESULTS

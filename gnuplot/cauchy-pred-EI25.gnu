@@ -7,8 +7,6 @@
 # Filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
 PH_DATA = "../data/physical-properties.csv"
-AP_DATA = "../data/Ap.csv"
-WD_DATA = "../data/W.csv"
 VG_DATA = "../data/~vogel-exponents.csv"
 CD_DATA = "../data/~Cd-quasi-stiff.csv"
 
@@ -26,8 +24,8 @@ max(x,y) = (x > y ? x : y)
 specimen(i) = system(sprintf("awk -F, 'NR == 1 {print $%i}' %s", i, FU_DATA))
 params(S) = (CD = Cd(S), AP = Ap(S), H = h(S), W = w(S), EI_25 = ei(S), E = vogel(S))
 h(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
-w(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {if ($2 == \"NULL\") {print \"NaN\"} else {print ($2+$3+$8+$9)/4}}' %s", S, WD_DATA)))
-ei(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $22}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
+w(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
+ei(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
 Cd(S) = (substr(S,1,1) eq "A" ? ALNUS_CD_mean : (substr(S,1,1) eq "P" ? POPULUS_CD_mean : SALIX_CD_mean))
 vogel(S) = (substr(S,1,1) eq "A" ? ALNUS_VOGEL_mean : (substr(S,1,1) eq "P" ? POPULUS_VOGEL_mean : SALIX_VOGEL_mean))
 
@@ -55,7 +53,7 @@ stats CD_DATA index 1 u 2 name "POPULUS_CD" nooutput
 stats CD_DATA index 2 u 2 name "SALIX_CD" nooutput
 
 # Projected area
-Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2}' %s | sed 's/NULL/NaN/'", S, AP_DATA)))
+Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
 
 # Calculate model error
 set table RESULTS
@@ -85,7 +83,7 @@ stats CD_DATA index 1 u 3 name "POPULUS_CD" nooutput
 stats CD_DATA index 2 u 3 name "SALIX_CD" nooutput
 
 # Projected area
-Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $8}' %s | sed 's/NULL/NaN/'", S, AP_DATA)))
+Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5}' %s | sed 's/NULL/NaN/'", S, PH_DATA)))
 
 # Calculate model error
 set table RESULTS
