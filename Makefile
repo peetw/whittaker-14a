@@ -63,6 +63,8 @@ clean-pdf: clean-extra
 # Remove intermediary LaTeX files that latexmk misses
 clean-extra:
 	$(RM) $(MAIN_SRC:.tex=.bbl)
+	$(RM) $(MAIN_SRC:.tex=.fff)
+	$(RM) $(MAIN_SRC:.tex=.ttt)
 
 # Remove all generated files
 clean-all: clean-pdf
