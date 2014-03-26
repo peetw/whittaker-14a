@@ -31,9 +31,7 @@ f(x) = x
 # FOLIATED
 ###############################################################################
 
-# Plot model predictions
 set output "../images/cauchy-pred-EI25-fol.pdf"
-
 set label 1 "(a)" at screen 0.075,0.075 center font ",18"
 
 plot	FOL_DATA index 0:4 u 1:2 pt 1 t "Alder", \
@@ -46,9 +44,7 @@ plot	FOL_DATA index 0:4 u 1:2 pt 1 t "Alder", \
 # DEFOLIATED
 ###############################################################################
 
-# Plot model predictions
 set output "../images/cauchy-pred-EI25-defol.pdf"
-
 set label 1 "(b)"
 
 plot	DEFOL_DATA index 0 u 1:2 pt 1 t "A1", \
