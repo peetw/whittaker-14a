@@ -1,0 +1,4 @@
+#,Dimensions,,,Bending_stiffness
+Specimen,Height (m),Width (m),Ap0 (m2),EI (Nm2)
+PA_h12,0.12,0.2016,0.00948,0.02769
+PA_h25,0.23,0.2016,0.014764,0.02769
