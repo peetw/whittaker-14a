@@ -12,9 +12,9 @@ BIB_SRC := $(MAIN_SRC:.tex=.bib) $(MAIN_SRC:.tex=.bst)
 
 # Gnuplot files
 IMG_DIR = images
-GNU_DIR = gnuplot
-GNU_SRC := $(shell find . -type f -name "*.plt")
-GNU_PDF := $(shell grep -H "set out" $(GNU_SRC) | sed 's/$(GNU_DIR)\/.*\($(IMG_DIR)\/.*\.pdf\).*/\1/')
+GNU_SRC := $(shell find . -type f -name "*.plt" -o -name "*.gnu")
+GNU_OUT := $(shell grep -H -e "set out" -e "RESULTS =" $(GNU_SRC) | sed 's/\(.*\/\).*\.[pltgnu]*.*"\(.*\)"/\1\2/')
+GNU_PDF := $(filter %.pdf,$(GNU_OUT))
 GNU_DEP = .depend
 
 # Submission directory and files
@@ -28,19 +28,18 @@ SUB_PS := $(MAIN_SRC:.tex=.ps)
 all: $(MAIN_PDF)
 
 # Compile main PDF
-$(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) #$(GNU_PDF)
+$(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF)
 	$(LATEXMK) -f -silent -pdf -pdflatex="pdflatex --shell-escape %O %S" $(MAIN_SRC)
 
-# Determine gnuplot PDF dependencies
+# Determine gnuplot dependencies
 $(GNU_DEP): $(GNU_SRC)
-	@echo Determining gnuplot PDF dependencies...
-	@grep -H "set out" $^ > $(GNU_DEP)
-	@sed -i 's/\(.*\)\($(GNU_DIR)\/.*\.plt\).*\($(IMG_DIR)\/.*\.pdf\).*/\1\3: \1\2/' $(GNU_DEP)
+	@echo Determining gnuplot dependencies...
+	@./makegnudep $^ > $(GNU_DEP)
 
 -include $(GNU_DEP)
 
-# Generate gnuplot PDF files
-$(GNU_PDF):
+# Generate gnuplot files
+$(GNU_OUT):
 	@mkdir -p $(IMG_DIR)
 	cd $(shell dirname $<) && $(GNUPLOT) $(shell basename $<) 2>/dev/null
 
@@ -67,6 +66,6 @@ clean-extra:
 
 # Remove all generated files
 clean-all: clean-pdf
-	$(RM) $(GNU_PDF)
+	$(RM) $(GNU_OUT)
 	$(RM) $(GNU_DEP)
 	$(RM) -r $(SUB_DIR)
