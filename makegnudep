@@ -9,7 +9,7 @@ for file in $@; do
 	outputs=$(grep "$file" -H -e "set out" -e "RESULTS =" | sed 's/\(.*\/\).*\.[pltgnu]*.*"\(.*\)"/\1\2/' | tr '\n' ' ' | sed 's/[[:space:]]*$//')
 
 	# Get inputs
-	inputs=$(grep "$file" -H -e "_DATA =" | sed 's/\(.*\/\).*\.[pltgnu]*.*"\(.*\)"/\1\2/' | tr '\n' ' ' | sed 's/[[:space:]]*$//')
+	inputs=$(grep "$file" -H -e "DATA =" | sed 's/\(.*\/\).*\.[pltgnu]*.*"\(.*\)"/\1\2/' | tr '\n' ' ' | sed 's/[[:space:]]*$//')
 
 	# Write dependencies
 	echo "$outputs: $file $inputs"
