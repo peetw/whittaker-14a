@@ -29,7 +29,7 @@ all: $(MAIN_PDF)
 
 # Compile main PDF
 $(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF)
-	$(LATEXMK) -f -silent -pdf -pdflatex="pdflatex --shell-escape %O %S" $(MAIN_SRC)
+	$(LATEXMK) -f -pdf -pdflatex="pdflatex --shell-escape %O %S" $(MAIN_SRC)
 
 # Determine gnuplot dependencies
 $(GNU_DEP): $(GNU_SRC)
