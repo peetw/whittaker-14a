@@ -6,7 +6,7 @@
 
 # Set filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
-AP_DATA = "../data/Projected_area.csv"
+AP_DATA = "../data/Ap.csv"
 RESULTS = "../data/~Cd-quasi-stiff.csv"
 
 # CSV input

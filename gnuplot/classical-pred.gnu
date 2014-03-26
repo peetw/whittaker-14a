@@ -6,7 +6,7 @@
 
 # Filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
-AP_DATA = "../data/Projected_area.csv"
+AP_DATA = "../data/Ap.csv"
 CD_DATA = "../data/~Cd-quasi-stiff.csv"
 
 TMP = "tmp.dat"

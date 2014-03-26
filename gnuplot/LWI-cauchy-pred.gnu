@@ -7,10 +7,9 @@
 # Filenames and variables
 FU_DATA = "../data/LWI-F-vs-U.csv"
 PH_DATA = "../data/LWI-physical-properties.csv"
-VG_DATA = "../data/~Vogel-exponents.csv"
+VG_DATA = "../data/~vogel-exponents.csv"
 CD_DATA = "../data/~Cd-quasi-stiff.csv"
 RESULTS = "../data/~LWI-cauchy-pred.csv"
-RESULTS2 = "../data/~LWI-cauchy-pred2.csv"
 
 TMP = "tmp.dat"
 TMP1 = "tmp1.dat"

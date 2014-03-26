@@ -5,8 +5,8 @@
 ###############################################################################
 
 # Filenames and variables
-FOL_DATA = "../data/~Cauchy-pred-EI25-fol.csv"
-DEFOL_DATA = "../data/~Cauchy-pred-EI25-defol.csv"
+FOL_DATA = "../data/~cauchy-pred-EI25-fol.csv"
+DEFOL_DATA = "../data/~cauchy-pred-EI25-defol.csv"
 
 # CSV input
 set datafile separator comma

@@ -6,7 +6,7 @@
 
 # Set filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
-RESULTS = "../data/~Vogel-exponents.csv"
+RESULTS = "../data/~vogel-exponents.csv"
 
 # CSV input
 set datafile separator comma

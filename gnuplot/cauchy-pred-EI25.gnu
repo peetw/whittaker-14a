@@ -6,10 +6,10 @@
 
 # Filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
-PH_DATA = "../data/Physical_properties.csv"
-AP_DATA = "../data/Projected_area.csv"
-WD_DATA = "../data/Widths.csv"
-VG_DATA = "../data/~Vogel-exponents.csv"
+PH_DATA = "../data/physical-properties.csv"
+AP_DATA = "../data/Ap.csv"
+WD_DATA = "../data/W.csv"
+VG_DATA = "../data/~vogel-exponents.csv"
 CD_DATA = "../data/~Cd-quasi-stiff.csv"
 
 TMP = "tmp.dat"
@@ -42,7 +42,7 @@ error(meas,pred) = 100 * abs(meas - pred) / meas
 # FOLIATED
 ###############################################################################
 
-RESULTS = "../data/~Cauchy-pred-EI25-fol.csv"
+RESULTS = "../data/~cauchy-pred-EI25-fol.csv"
 
 # Species-averaged Vogel exponents
 stats VG_DATA index 0 u 4 name "ALNUS_VOGEL" nooutput
@@ -72,7 +72,7 @@ system(sprintf("awk '{prev[NR] = $4; if ($2 == \"Curve\") {name = $4; gsub(/\"/,
 # DEFOLIATED
 ###############################################################################
 
-RESULTS = "../data/~Cauchy-pred-EI25-defol.csv"
+RESULTS = "../data/~cauchy-pred-EI25-defol.csv"
 
 # Species-averaged Vogel exponents
 stats VG_DATA index 0 u 8 name "ALNUS_VOGEL" nooutput
