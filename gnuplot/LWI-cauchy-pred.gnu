@@ -28,7 +28,7 @@ params(S) = (CD = POPULUS_CD_mean, AP = Ap(S), H = h(S), W = w(S), EI = ei(S), E
 Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s", S, PH_DATA)))
 h(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2}' %s", S, PH_DATA)))
 w(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3}' %s", S, PH_DATA)))
-ei(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5}' %s", S, PH_DATA)))
+ei(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6}' %s", S, PH_DATA)))
 
 Ca(U) = max(1, (RHO * U**2 * AP * H * W) / EI)
 

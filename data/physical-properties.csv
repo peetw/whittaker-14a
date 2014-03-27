@@ -1,4 +1,4 @@
-#,Height,Width,Proj. area (fol),Proj. area (defol),Flex. rigid.
+#,Height,Width,Foliated,Defoliated,Flex. rigid.
 # Specimen,H (m),W (m),Ap0 (m2),Ap0 (m2),EI_25 (Nm2)
 A1,2.45,1.945,0.5378,0.187,71
 A2,3.6,2.641,0.7233,NULL,430
