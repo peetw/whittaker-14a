@@ -31,7 +31,7 @@ error(meas,pred) = 100.0 * abs(meas - pred) / meas
 # FOLIATED
 ###############################################################################
 
-RESULTS = "../data/~classical-pred-fol.csv"
+RESULTS = "../data/~rigid-pred-fol.csv"
 
 # Species-averaged drag coefficients
 stats CD_DATA index 0 u 2 name "ALNUS_CD" nooutput
@@ -56,7 +56,7 @@ system(sprintf("awk '{prev[NR] = $4; if ($2 == \"Curve\") {name = $4; gsub(/\"/,
 # DEFOLIATED
 ###############################################################################
 
-RESULTS = "../data/~classical-pred-defol.csv"
+RESULTS = "../data/~rigid-pred-defol.csv"
 
 # Species-averaged drag coefficients
 stats CD_DATA index 0 u 3 name "ALNUS_CD" nooutput
