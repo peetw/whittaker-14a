@@ -5,3 +5,19 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \noindent{}It is generally accepted that global climate change is set to increase the frequency of extreme weather events, such as heat waves, storms, droughts, and more intense flooding \citep{Wetherald-02, UKCIP-09, IPCC-13}. With respect to flooding, and fluvial flooding in particular, it is increasingly recognized that `hard' engineering defences are unsustainable and that a more holistic, whole-catchment approach is required in order to effectively manage flood risk \citep{ICE-01, King-04, Pitt-08}. Within this framework, riparian vegetation and woodland can play an important role in mitigating fluvial flood risk by providing additional roughness and blockage to flood flows, reducing run-off via increased infiltration rates \citep{Marshall-14}, and encouraging large woody debris dams to form \citep{Nisbet-11}.
+
+In numerical studies, the total hydraulic resistance $f$ of vegetation can be decomposed into a bed friction factor $f'$ and a form factor $f''$, according to the linear superposition principle $f = f' + f''$ (\eg \citealp{Petryk-75, Yen-02}). Investigations into the parameterization of the form factor have typically focused on rigid and cylindrical roughness elements (\eg \citealp{Li-73, Huthoff-07}). In such cases, the form factor is related to the spatially-averaged drag force $\langle F \rangle$ via:
+%
+\begin{equation}
+f'' = \frac{8 \langle F \rangle}{s_x s_y \rho U^2}
+\label{eq:form-factor}
+\end{equation}
+%
+where $s_x$ and $s_y$ are the longitudinal and lateral spacing of the roughness elements; $\rho$ is the density of the fluid; and $U$ is the reference velocity, typically taken as the free stream velocity. The classical drag force equation for a single rigid roughness element can be expressed as:
+%
+\begin{equation}
+F = \frac{1}{2} \rho C_d A_p U^{2}
+\label{eq:classical-drag}
+\end{equation}
+%
+where $C_d$ is the dimensionless drag coefficient and $A_p$ is the frontal projected area of the body.
