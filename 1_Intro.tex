@@ -21,3 +21,18 @@ F = \frac{1}{2} \rho C_d A_p U^{2}
 \end{equation}
 %
 where $C_d$ is the dimensionless drag coefficient and $A_p$ is the frontal projected area of the body.
+
+For rigid roughness elements, the projected area is constant with velocity by definition and the variation in drag coefficient with Reynolds number $Re$ for cylinders and other standard objects is well documented (\eg \citealp{Douglas-05}). For flexible vegetation, however, the drag force becomes much harder to predict as both the projected area and drag coefficient are a function of the flow velocity \citep{Gosselin-11, Dittrich-12, Jalonen-13a}. This is due to the tendency of flexible vegetation to reconfigure and streamline in response to aero- or hydro-dynamic loading \citep{Vogel-84}, thus reducing the magnitude of the drag force they experience \citep{Harder-04, Nikora-10}.
+
+Indeed, many atmospheric and hydraulic studies involving flexible vegetation have observed a deviation away from the quadratic force-velocity relationship described by Eq.~\eqref{eq:classical-drag} (see, for example, \citealp{Fathi-97, Oplatka-98, Jarvela-04a, Sand-Jensen-08a, Wilson-08, Schoneboom-11, Jalonen-13b, Siniscalchi-13}). The extent of this deviation has often been expressed in terms of a Vogel exponent $\psi$ \citep{Vogel-84, Gaylord-94, Gosselin-10b, Langre-12}. In general terms and not considering the dependency of $C_d$ on $Re$, the Vogel exponent modifies the power to which the velocity is raised in the classical drag formula, so that:
+%
+\begin{equation}
+F \sim U^{2+\psi}
+\label{eq:vogel-exponent}
+\end{equation}
+%
+where $\psi = 0$ would be valid for a rigid roughness element and $\psi = -1$ would indicate a linear force-velocity relationship, as suggested for flexible vegetation at certain velocities \citep{Oplatka-98, Sand-Jensen-03, Cullen-05, Xavier-10, Folkard-11}.
+
+It can be seen from Eqs.~\eqref{eq:classical-drag} and \eqref{eq:vogel-exponent} that the value of the Vogel exponent is directly related to the rate at which the projected area and drag coefficient decrease with increasing flow velocity, \ie the rate of reconfiguration. As a result, the correct parameterization of the dependence of $A_p$ and $C_d$ on the flow velocity remains one of the most important problems to solve for the accurate modelling of flexible vegetation.
+
+Although some progress has been made by combining $A_p$ and $C_d$ into a lumped $C_d A_p$ coefficient \citep{Armanini-05, Wilson-08}, this approach does not address the underlying issue that $A_p$ and $C_d$ are dependent on the vegetation's morphology \citep{Mayhead-73, Vogel-89, Boller-06, Dittrich-12}, biomechanical properties \citep{Fathi-97, Chen-11, Albayrak-12, Luhar-13, Whittaker-13}, and level of foliation \citep{Jarvela-02b, Armanini-05, Wilson-08, Vastila-11}.
