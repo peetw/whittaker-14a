@@ -18,7 +18,6 @@ set datafile separator comma
 
 # Functions for data fitting
 RHO = 1000
-f(x) = x
 max(x,y) = (x > y ? x : y)
 
 specimen(i) = system(sprintf("awk -F, 'NR == 1 {print $%i}' %s", i, FU_DATA))
