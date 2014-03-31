@@ -33,8 +33,7 @@ $(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF)
 
 # Determine gnuplot dependencies
 $(GNU_DEP): $(GNU_SRC)
-	@echo Determining gnuplot dependencies...
-	@./makegnudep $^ > $(GNU_DEP)
+	./makegnudep $^ > $(GNU_DEP)
 
 -include $(GNU_DEP)
 
@@ -45,7 +44,7 @@ $(GNU_OUT):
 
 # Organize files ready for submission to journal
 submission: $(SUB_PS)
-	mkdir -p $(SUB_DIR)
+	@mkdir -p $(SUB_DIR)
 	cp $(SUB_PS) $(GNU_PDF) $(SUB_DIR)
 
 # Compile PS file for submission
