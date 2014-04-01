@@ -13,27 +13,27 @@ C_{d\chi} = \frac{2 F_0}{\rho A_{p0} U^2_0}
 \label{eq:quasi-stiff}
 \end{equation}
 %
-where $F_0$ and $U_o$ denote the force-velocity pair obtained at the lowest towing velocity. For all specimens this velocity was 0.125~\mps. The resulting species-averaged quasi-stiff drag coefficients for the Hydralab specimens are presented in Table~\ref{tab:quasi-stiff}.
+where $F_0$ and $U_o$ denote the force-velocity pair obtained at the lowest towing velocity. For all specimens this velocity was 0.125~\mps. The resulting species-averaged quasi-stiff drag coefficients for the Hydralab specimens are presented in Table~\ref{tab:model-params}.
 
 \begin{table}
-\caption{Species-averaged quasi-stiff drag coefficients for the foliated and defoliated specimens. The number of specimens considered is also given.}
+\caption{Species-averaged quasi-stiff drag coefficients and Vogel exponents for the foliated and defoliated specimens. The number of specimens considered for each parameter is also given.}
 \centering
-\sisetup{table-format=1.3}
+\sisetup{table-format=-1.3}
 \begin{footnotesize}
-\begin{tabular}{lSS[table-format=2]SS[table-format=2]}
+\begin{tabular}{lSS[table-format=2]SS[table-format=2]SS[table-format=2]SS[table-format=2]}
 \toprule
- & \multicolumn{2}{c}{Foliated} & \multicolumn{2}{c}{Defoliated} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5}
-{Species} & {$C_{d\chi}$} & {$N$} & {$C_{d\chi}$} & {$N$} \\ \midrule
-\alnus & 0.994 & 5 & 0.794 & 1 \\
-\populus & 0.756 & 3 & 1.044 & 1 \\
-\salix & 0.877 & 11 & 0.941 & 2 \\
-All specimens & 0.889 & 19 & 0.93 & 4 \\ \bottomrule
+ & \multicolumn{4}{c}{Foliated} & \multicolumn{4}{c}{Defoliated} \\ \cmidrule(lr){2-5} \cmidrule(lr){6-9}
+{Species} & {$C_{d\chi}$} & {$N$} & {$\psi$} & {$N$} & {$C_{d\chi}$} & {$N$} & {$\psi$} & {$N$} \\ \midrule
+\alnus & 0.994 & 5 & -0.728 & 5 & 0.794 & 1 & -0.573 & 4 \\
+\populus & 0.756 & 3 & -0.799 & 7 & 1.044 & 1 & -0.813 & 6 \\
+\salix & 0.877 & 11 & -0.809 & 19 & 0.941 & 2 & -0.838 & 16 \\
+All specimens & 0.889 & 19 & -0.794 & 31 & 0.93 & 4 & -0.791 & 26 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
-\label{tab:quasi-stiff}
+\label{tab:model-params}
 \end{table}
 
-From Table~\ref{tab:quasi-stiff} it can be seen that the drag coefficients are generally higher when the specimens are defoliated. This is thought to be due to the fact that the defoliated specimens more closely resemble a collection of rigid cylinders at low velocities and thus have a drag coefficient of around unity \citep{Shames-03}, while the foliage on the foliated specimens is more flexible and thus lowers the overall drag coefficient. The exception to this pattern are the alder specimens, although only one defoliated $C_{d\chi}$ value was available. Furthermore, this value was based on a projected area estimated from the total one-sided stem area rather than determined directly from photographic analysis.
+From Table~\ref{tab:model-params} it can be seen that the drag coefficients are generally higher when the specimens are defoliated. This is thought to be due to the fact that the defoliated specimens more closely resemble a collection of rigid cylinders at low velocities and thus have a drag coefficient of around unity \citep{Shames-03}, while the foliage on the foliated specimens is more flexible and thus lowers the overall drag coefficient. The exception to this pattern are the alder specimens, although only one defoliated $C_{d\chi}$ value was available. Furthermore, this value was based on a projected area estimated from the total one-sided stem area rather than determined directly from photographic analysis.
 
 It is also interesting to note that the quasi-stiff drag coefficients calculated here are considerably greater than those found for similar species via the application of Eq.~\eqref{eq:form-factor-chi}. For example, \citet{Aberle-13} summarized $C_{d\chi}$ values from a number of previous studies, which included specimens of \textit{Populus nigra} ($C_{d\chi} = 0.33$), \textit{Salix caprea} ($C_{d\chi} = 0.43$) and \textit{Salix triandra x viminalis} ($C_{d\chi} = 0.53$). The lower values for $C_{d\chi}$ calculated in those studies are most likely a result of the fact that the full velocity range is used to derive $C_{d\chi}$ from Eq.~\eqref{eq:form-factor-chi}, whereas only the initial velocity is required in Eq.~\eqref{eq:quasi-stiff}. This suggests that the parameterization presented here is more suitable as it is not dependent on the upper velocity achieved during experimental testing.
 
@@ -50,25 +50,8 @@ The calculation of an initial, quasi-stiff drag coefficient also allows the depe
 
 From Fig.~\ref{fig:cauchy-reconf-EI25} it can be seen that the variation follows the expected behaviour, \ie that the drag force on the specimens only deviates away from the rigid approximation once the specimens begin to reconfigure ($Ca > 1$). This thus suggests that the parameterization of the vegetative Cauchy number in Eq.~\eqref{eq:cauchy-number} is valid.
 
-In the previous section, it was shown that the gradient of the curve in Fig.~\ref{fig:cauchy-reconf-EI25} is equivalent to $\psi / 2$. Although the Vogel exponent was originally formulated to investigate regions of high deformation \citep{Vogel-84}, it has since been determined from the full force-velocity range in many studies involving flexible vegetation (\eg \citealp{Aberle-12, Jalonen-13a, Vastila-13}). This is mainly due to the subjectivity of specifying lower or upper cut-off velocities. In this study therefore, Vogel exponents are calculated from a power-law regression analysis using the full force-velocity range. The resulting species-averaged values are summarized in Table~\ref{tab:vogel-exp}. Discussion and comparison of the Vogel exponent values to those in the literature can be found in \citet{Whittaker-13}.
+In the previous section, it was shown that the gradient of the curve in Fig.~\ref{fig:cauchy-reconf-EI25} is equivalent to $\psi / 2$. Although the Vogel exponent was originally formulated to investigate regions of high deformation \citep{Vogel-84}, it has since been determined from the full force-velocity range in many studies involving flexible vegetation (\eg \citealp{Aberle-12, Jalonen-13a, Vastila-13}). This is mainly due to the subjectivity of specifying lower or upper cut-off velocities. In this study therefore, Vogel exponents are calculated from a power-law regression analysis using the full force-velocity range. The resulting species-averaged values are summarized in Table~\ref{tab:model-params}. Discussion and comparison of the Vogel exponent values to those in the literature can be found in \citet{Whittaker-13}.
 
-\begin{table}
-\caption{Species-averaged Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated specimens. The number of specimens considered and the standard deviations are also given.}
-\centering
-\sisetup{table-format=-1.3}
-\begin{footnotesize}
-\begin{tabular}{lSS[table-format=1.3]S[table-format=2]SS[table-format=1.3]S[table-format=2]}
-\toprule
- & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
-{Species} & {$\psi$} & {$\sigma$} & {$N$} & {$\psi$} & {$\sigma$} & {$N$} \\ \midrule
-\alnus & -0.728 & 0.081 & 5 & -0.573 & 0.141 & 4 \\
-\populus & -0.799 & 0.081 & 7 & -0.813 & 0.126 & 6 \\
-\salix & -0.809 & 0.122 & 19 & -0.838 & 0.076 & 16 \\
-All specimens & -0.794 & 0.11 & 31 & -0.791 & 0.135 & 26 \\ \bottomrule
-\end{tabular}
-\end{footnotesize}
-\label{tab:vogel-exp}
-\end{table}
 
 \begin{figure}
 \centering
