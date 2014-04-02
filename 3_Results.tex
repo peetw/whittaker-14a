@@ -85,6 +85,8 @@ It can be seen from Table~\ref{tab:cauchy-error} that the Cauchy model proposed 
 
 The predictions for the defoliated specimens appear to be more accurate than those for the foliated specimens. This is most likely due to the small sample sizes used to determine the species-specific values for the defoliated specimens and thus the species-averaged values better reflect the individual specimens.
 
+In order to validate the Cauchy approach, the model is applied to the independent force-velocity data for the artificial poplar from the LWI experiments. As the artificial poplar branches have previously been shown to behave in a similar manner to their natural counterparts when subject to hydrodynamic loading \citep{Dittrich-12}, the species-specific quasi-stiff drag coefficient and Vogel exponent are taken to be the same as those determined for the foliated poplar specimens in this study (Table~\ref{tab:model-params}). The remaining physical properties are taken from Section \ref{sec:LWI}, with the specimen's height $H$ set to the water depth ($h = 0.12$~m) in the partially submerged case. The resulting drag force predictions are presented in Fig.~\ref{fig:LWI-cauchy-pred}, for the partially and fully submerged flow conditions. Drag forces obtained through a rigid approximation (\ie $\psi = 0$) are also included for reference.
+
 \begin{figure}
 \centering
 \subfloat{\label{fig:LWI-cauchy-pred-h12}\includegraphics{LWI-cauchy-pred-h12}}
@@ -93,3 +95,9 @@ The predictions for the defoliated specimens appear to be more accurate than tho
 \caption{Measured and predicted drag force for the artificial poplar from the LWI experiments during: (a) partially submerged; and (b) fully submerged flow conditions. The drag force obtained from a `rigid' approach (\ie without accounting for reconfiguration) is also shown.}
 \label{fig:LWI-cauchy-pred}
 \end{figure}
+
+From Fig.~\ref{fig:LWI-cauchy-pred} it can be seen that there is excellent agreement between the Cauchy model and the measured drag forces for the fully submerged condition. Indeed, the average error for the Cauchy model in this case is only \SI{6.6}{\percent}, which represents a roughly two order of magnitude improvement over the rigid approximation ($\epsilon = \SI{142}{\percent}$).
+
+The model appears to be somewhat less accurate when applied to the partially submerged condition, where the average error is \SI{50.5}{\percent}. Although the gradient of the force-velocity curve is well-captured for the partially submerged condition, the over-prediction of the drag force by both the Cauchy and rigid models suggests that the projected area in still air or the quasi-stiff drag coefficient may have been over-estimated. Despite this, however, the Cauchy model still represents a fairly considerable improvement over the rigid approximation ($\epsilon = \SI{116}{\percent}$).
+
+The successful application of the Cauchy model to the artificial poplar branch, in addition to the Hydralab data, has thus shown that the model is valid for specimens of differing scale, flexibility and relative submergence.
