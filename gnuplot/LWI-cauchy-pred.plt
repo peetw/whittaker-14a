@@ -31,7 +31,7 @@ set multiplot layout 1,2
 # PLOT h12
 ##################################################################################################################
 
-set label 1 "(a)" at screen 0.05,0.075 center font ",18"
+set label 1 "(a)" at graph 0.91,0.09 center font ",18"
 
 plot	DATA index 0 u 1:2 w points pt 2 t "Measured", \
 		DATA index 0 u 1:3 lt 2 t "Predicted", \
@@ -42,7 +42,7 @@ plot	DATA index 0 u 1:2 w points pt 2 t "Measured", \
 # PLOT h25
 ##################################################################################################################
 
-set label 1 "(b)" at screen 0.55,0.075 center font ",18"
+set label 1 "(b)"
 
 plot	DATA index 1 u 1:2 w points pt 2 t "Measured", \
 		DATA index 1 u 1:3 lt 2 t "Predicted", \

@@ -35,7 +35,7 @@ f(x) = x
 # FOLIATED
 ###############################################################################
 
-set label 1 "(a)" at screen 0.05,0.075 center font ",18"
+set label 1 "(a)" at graph 0.91,0.09 center font ",18"
 
 plot	FOL_DATA index 0:4 u 1:2 pt 1 t "Alder", \
 		FOL_DATA index 5:7 u 1:2 pt 4 t "Poplar", \
@@ -47,7 +47,7 @@ plot	FOL_DATA index 0:4 u 1:2 pt 1 t "Alder", \
 # DEFOLIATED
 ###############################################################################
 
-set label 1 "(b)" at screen 0.55,0.075 center font ",18"
+set label 1 "(b)"
 
 plot	DEFOL_DATA index 0 u 1:2 pt 1 t "A1", \
 		DEFOL_DATA index 1 u 1:2 pt 4 t "P1", \
