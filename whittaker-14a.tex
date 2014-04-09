@@ -1,38 +1,17 @@
 % Document class
-\documentclass[11pt]{article}
+\documentclass[preprint,12pt,sort&compress]{elsarticle}
 
 % Packages
-\usepackage{amsmath}						% Extra equation environments (before newtxmath)
+\usepackage{amsmath}						% Required for \eqref
 \usepackage{newtxtext}						% Use Times New Roman font
 \usepackage{newtxmath}						% Allow itallic Greek symbols
 \usepackage{siunitx}						% Better handling of numbers and units
-\usepackage{lineno} \linenumbers			% Add line numbers
-\usepackage[nolists,tablesfirst]{endfloat}	% Force figures and tables to the end of the document
-\usepackage{natbib}							% Referencing package
-\bibpunct{(}{)}{,}{a}{}{,}					% Specificy citation style
-\usepackage{setspace}						% Set line spacing
-\usepackage[top=1in, bottom=1.2in, left=1.5in, right=1.5in]{geometry}	% Set margins
-\usepackage{titlesec}						% Redefine section header formats
-\usepackage{array}							% More table commands
+\usepackage{lineno}							% Add line numbers
 \usepackage{booktabs}						% Make tables more professional
-\usepackage{graphicx}						% Include for graphics
 \usepackage{xspace}							% Adds space after \commands
 
 % List paths to included graphics
 \graphicspath{{images/}}
-
-% Formatting
-\titleformat{\section}[block]{\normalsize\bf}{\thesection.}{0.75em}{}[]
-\titleformat{\subsection}[block]{\normalsize\it}{\thesubsection.}{0.75em}{}[]
-\renewcommand{\title}[1]{\noindent{}{\Large #1}\bigskip}
-\renewcommand{\author}[4]{
-	\ifx&#2&
-		\noindent{}\MakeUppercase{#1}, #3, \textit{#4}.\medskip\\
-	\else
-		\noindent{}\MakeUppercase{#1} (IAHR Member), #3, \textit{#4}.\medskip\\
-	\fi
-}
-\newcommand{\email}[1]{\noindent{}\textit{Email: #1}\medskip\bigskip}
 
 % My commands
 \newcommand{\ie}{i.e.\xspace}
@@ -51,27 +30,37 @@
 % FRONT MATTER
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{document}
-\begin{spacing}{1.5}
 
-\begin{titlepage}
+\begin{frontmatter}
 	\title{An improved Cauchy model approach for predicting the drag and reconfiguration of flexible vegetation}
-
-	\author{Peter Whittaker}{}{PhD Student}{Hydro-environmental Research Centre, School of Engineering, Cardiff University, The Parade, Cardiff, CF24 3AA, UK}
-	\email{whittakerp@cf.ac.uk (Corresponding author)}
-
-	\author{Catherine Wilson}{Yes}{Senior Lecturer}{Hydro-environmental Research Centre, School of Engineering, Cardiff University, The Parade, Cardiff, CF24 3AA, UK}
-	\email{wilsonca@cf.ac.uk}
 	
-	\author{Jochen Aberle}{Yes}{Professor}{Department of Hydraulic and Environmental Engineering, The Norwegian University of Science and Technology, Trondheim, Norway}
-	\email{jochen.aberle@ntnu.no}
-\end{titlepage}
+	\author[hrc]{Peter Whittaker\corref{cor1}}
+	\ead{whittakerp@cf.ac.uk}
+	
+	\author[hrc]{Catherine Wilson}
+	\ead{wilsonca@cf.ac.uk}
+	
+	\author[hee]{Jochen Aberle}
+	\ead{jochen.aberle@ntnu.no}
+	
+	\cortext[cor1]{Corresponding author}
+	\address[hrc]{Hydro-environmental Research Centre, School of Engineering, Cardiff University, The Parade, Cardiff, CF24 3AA, UK}
+	\address[hee]{Department of Hydraulic and Environmental Engineering, The Norwegian University of Science and Technology, Trondheim, Norway}
+	
+	\begin{abstract}
+		\input{0_Abstract}
+	\end{abstract}
+	
+	\begin{keyword}
+	Cauchy number \sep hydrodynamic drag \sep reconfiguration \sep riparian vegetation \sep Vogel exponent
+	\end{keyword}
+\end{frontmatter}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % MAIN DOCUMENT
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\title{An improved Cauchy model approach for predicting the drag and reconfiguration of flexible vegetation}
-\input{0_Abstract}
+\linenumbers
 \input{1_Intro}
 \input{2_Method}
 \input{3_Results}
@@ -83,8 +72,9 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % REFERENCES
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\bibliographystyle{whittaker-14a}
+\section*{References}
+\bibliographystyle{elsarticle-num}
 \bibliography{whittaker-14a}
 
-\end{spacing}
 \end{document}
+\endinput

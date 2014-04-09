@@ -8,7 +8,7 @@ MAIN_SRC = whittaker-14a.tex
 MAIN_PDF := $(MAIN_SRC:.tex=.pdf)
 
 # BibTeX files
-BIB_SRC := $(MAIN_SRC:.tex=.bib) $(MAIN_SRC:.tex=.bst)
+BIB_SRC := $(MAIN_SRC:.tex=.bib) elsarticle-num.bst
 
 # Gnuplot files
 IMG_DIR = images
@@ -65,6 +65,7 @@ clean-pdf: clean-extra
 clean-extra:
 	$(RM) $(MAIN_SRC:.tex=.bbl)
 	$(RM) $(MAIN_SRC:.tex=.fff)
+	$(RM) $(MAIN_SRC:.tex=.spl)
 	$(RM) $(MAIN_SRC:.tex=.ttt)
 
 # Remove all generated files
