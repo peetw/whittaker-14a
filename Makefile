@@ -13,7 +13,9 @@ BIB_SRC := $(MAIN_SRC:.tex=.bib) $(MAIN_SRC:.tex=.bst)
 # Gnuplot files
 IMG_DIR = images
 GNU_SRC := $(shell find . -type f -name "*.plt" -o -name "*.gnu")
+ifdef GNU_SRC
 GNU_OUT := $(shell grep -H -e "set out" -e "RESULTS =" $(GNU_SRC) | sed 's/\(.*\/\).*\.[pltgnu]*.*"\(.*\)"/\1\2/')
+endif
 GNU_PDF := $(filter %.pdf,$(GNU_OUT))
 GNU_DEP = .depend
 
