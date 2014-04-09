@@ -12,7 +12,7 @@ set datafile separator comma
 
 # Plot options
 set terminal pdfcairo monochrome enhanced dashed size 5.2,2.3 font "NimbusRomNo9L-Regu,18" fontscale 0.4
-set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0,0.5
+set xlabel "{/NimbusRomNo9L-ReguItal U} (m/s)" offset 0,0.5
 set ylabel "{/NimbusRomNo9L-ReguItal F} (N)" offset 2.5,0
 set xrange [0:1]
 set yrange [0:2]
