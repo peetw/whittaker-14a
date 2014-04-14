@@ -20,7 +20,7 @@ In addition to the measured physical properties, the specimens were photographed
 It should be noted that most specimens were photographed in a foliated state, with only the P1 and S2 specimens photographed in a defoliated state. It was possible to estimate additional defoliated projected areas for the A1 and S1 specimens, however, as the total one-sided stem areas were recorded for these and the P1 specimen, allowing an empirical scaling factor between one-sided stem area and projected area to be determined. The resulting projected areas are presented in Table~\ref{tab:specimen-properties} for each of the specimens, along with their height and width in still air, and the flexural rigidity of the main stem.
 
 \begin{table}
-\caption{Measured physical properties of the alder (A), poplar (P) and willow (S) specimens. A dash (-) indicates data not recorded. The suffix `B' denotes a branch cut from the specimen with the same prefix.}
+\caption{Measured physical properties of the alder (A), poplar (P) and willow (S) Hydralab specimens. A dash (-) indicates data not recorded. The suffix `B' denotes a branch cut from the specimen with the same prefix.}
 \centering
 \sisetup{table-format=1.2}
 \begin{footnotesize}
@@ -71,9 +71,34 @@ S12 & 4.1 & 1.62 & 0.327 & {-} & 141 \\ \bottomrule
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \label{sec:LWI}
 
-The data from this study consist of drag force measurements for an isolated artificial poplar branch, tested in partially ($h = 0.12$~m) and fully ($h = 0.25$~m) submerged conditions and with flow velocities ranging from 0.198~\mps{} to 0.957~\mps{}. The data were obtained under steady uniform flow conditions in a tilting flume of length 32~m, width 0.6~m and depth 0.4~m. Drag forces were recorded using a custom strain gauge setup (described in detail in \citep{Schoneboom-08}) that had a temporal resolution of 200~Hz and an accuracy of 0.02~N. Full details of the experimental procedure can be found in \cite{Schoneboom-11}.
+The data from this study consist of drag force measurements for isolated branches of natural willow, natural poplar, and artificial poplar, tested in partially ($h = 0.12$~m) and fully ($h = 0.25$~m) submerged conditions and with flow velocities ranging from 0.198~\mps{} to 0.957~\mps{}. The data were obtained under steady uniform flow conditions in a tilting flume of length 32~m, width 0.6~m and depth 0.4~m. Drag forces were recorded using a custom strain gauge setup (described in detail in \citep{Schoneboom-08}) that had a temporal resolution of 200~Hz and an accuracy of 0.02~N. Full details of the branches and experimental procedure can be found in \cite{Schoneboom-11}. The artificial poplars are included here as they have been found to show similar resistance behaviour to their natural counterparts \citep{Dittrich-12}.
 
-In addition to the force-velocity data, the flexural rigidity of the main stem ($EI = 0.0277$~\bstiff{}), the width of the plant in still air ($W = 0.202$~m), and the projected areas in still water for the partially ($A_{p0} = 94.8$~cm$^2$) and fully ($A_{p0} = 147.6$~cm$^2$) submerged conditions were also recorded. The artificial poplar branches ($H = 0.23$~m) are described in \cite{Schoneboom-09} and have been found to show similar resistance behaviour to their natural counterparts \citep{Dittrich-12}.
+In addition to the force-velocity data, key physical properties, such as the stem diameter, height, width, and projected area in still air were recorded. Bending stiffness tests were also carried out to determine the elastic modulus for the wire stem of the artificial poplar \citep{Schoneboom-11}. For the two natural branches, main-stem elastic moduli are taken from the species-averaged values for the Hydralab specimens \citep{Whittaker-13}. The measured physical properties are summarized in Table~\ref{tab:LWI-specimens}. Note that the water depth is used as the specimen height for the partially submerged cases.
+
+\begin{table}
+\begin{threeparttable}
+\caption{Measured physical properties of the poplar (P) and willow (W) LWI specimens. The suffixes `A' and `N' denote artificial and natural branches, respectively, while `1' and `2' denote partially and fully submerged flow conditions, respectively.}
+\centering
+\sisetup{table-format=2}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=2.1]S[table-format=3]S[table-format=1.1]S[table-format=1.2e2]}
+\toprule
+ & {Height} & {Width} & {Foliated} & {Stem diam.} & {Elastic mod.} \\
+{Specimen} & {$H$ (cm)} & {$W$ (cm)} & {$A_{p0}$ (cm$^2$)} & {$d$ (mm)} & {$E$ (\ymod{})} \\ \midrule
+PN1 & 12 & 21 & 137 & 3.6 & 5.94e9 {\tnote{a}} \\
+PN2 & 24 & 25 & 154 & 3.6 & 5.94e9 {\tnote{a}} \\
+PA1 & 12 & 20.2 & 95 & 3 & 6.97e9 \\
+PA2 & 23 & 20.2 & 148 & 3 & 6.97e9 \\
+WN1 & 12 & 23 & 77 & 3.2 & 4.55e9 {\tnote{a}} \\
+WN2 & 25 & 28.5 & 205 & 3.2 & 4.55e9 {\tnote{a}} \\ \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item[a] Elastic modulus taken from Hydralab specimens' species-average
+\end{tablenotes}
+\end{footnotesize}
+\label{tab:LWI-specimens}
+\end{threeparttable}
+\end{table}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
