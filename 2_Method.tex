@@ -119,11 +119,11 @@ When investigating the drag force of flexible vegetation, a number of previous s
 For regions where the drag coefficient is independent of the Reynolds number, it has been shown that the reconfiguration of flexible objects, such as plates and fibres, is a function of the Cauchy number \citep{Gosselin-10b, Gosselin-11, Barois-13}. The effect of reconfiguration is expressed in terms of a dimensionless number $\mathcal{R}$, which compares the measured drag force to that of an equivalent rigid object with the same morphology:
 %
 \begin{equation}
-\mathcal{R} = \frac{2F}{\rho C_d A_{p0} U^2}
+\mathcal{R} = \frac{2F}{\rho C_{d0} A_{p0} U^2}
 \label{eq:reconfiguration}
 \end{equation}
 %
-where $A_{p0}$ is the projected area in still air.
+where $C_{d0}$ is the `rigid' drag coefficient; and $A_{p0}$ is the projected area in still air.
 
 The Cauchy number quantifies the compressibility of objects in a fluid flow through the ratio of the inertial and elastic forces \citep{Blevins-90, Cermak-98, Chakrabarti-02}. In this study, the dimensionless Cauchy number is parameterized as:
 %
@@ -136,20 +136,20 @@ where $EI$ is the flexural rigidity of the main stem; and $H$ and $W$ are the sp
 
 \cite{Luhar-11} predicted the drag force and posture of idealized seagrasses and marine macroalgae with high accuracy using a similar Cauchy number to Eq.~\eqref{eq:cauchy-number}, except that the square of the specimens' length was used in place of the product of the specimens' height and width. The modification proposed here reflects the change in morphology from slender seagrasses to full-scale trees.
 
-Considering that $\mathcal{R} = f(Ca)$ and assuming that the density of the fluid is constant, it follows from Eqs.~\eqref{eq:reconfiguration} and \eqref{eq:cauchy-number} that the characteristic drag coefficient is a function of the Cauchy number, i.e. $C_d A_p = f(Ca)$ \citep{Langre-08}. Furthermore, assuming that the relationship between $\mathcal{R}$ and $Ca$ follows a power law, it can be found that the power to which the Cauchy number is raised is equivalent to half the Vogel exponent ($\psi / 2$). The variation in the characteristic drag coefficient with velocity can therefore be described by the following:
+Assuming that the density of the fluid is constant, the deviation of the reconfiguration number $\mathcal{R}$ away from unity with increasing velocity for flexible vegetation must be caused solely by the change in the characteristic drag coefficient term in Eq.~\eqref{eq:classical-drag}. Considering that $\mathcal{R} = f(Ca)$ \citep{Gosselin-10b, Gosselin-11, Langre-12, Barois-13}, it follows that the characteristic drag coefficient is a function of the Cauchy number, i.e. $C_d A_p = f(Ca)$ \citep{Langre-08}. Furthermore, assuming that the relationship between $\mathcal{R}$ and $Ca$ follows a power law, it can be found that the power to which the Cauchy number is raised is equivalent to half the Vogel exponent ($\psi / 2$). The variation in the characteristic drag coefficient with velocity can therefore be described by the following:
 %
 \begin{equation}
-C_d A_p = C_{d\chi} A_{p0} Ca^{\psi/2}
+C_d A_p = C_{d0} A_{p0} Ca^{\psi/2}
 \label{eq:cauchy-CdAp}
 \end{equation}
 %
-where $C_{d\chi}$ is a species-specific drag coefficient, similarly to Eq.~\eqref{eq:form-factor-chi}. The Vogel exponent is also thought to be species-specific \citep{Jarvela-04a, Aberle-12, Aberle-13}.
+where $C_{d0}$ is taken to be species-specific, similarly to $C_{d\chi}$ in Eq.~\eqref{eq:form-factor-chi}. The Vogel exponent is also thought to be species-specific \citep{Jarvela-04a, Aberle-12, Aberle-13}.
 
-Physically, Eq.~\eqref{eq:cauchy-CdAp} represents the magnitude ($Ca$) and rate ($\psi$) of the reconfiguration that flexible objects experience in fluid flows. It is also applicable to rigid bodies, since when $\psi = 0$ there will be no variation in the characteristic drag coefficient, assuming independence of Reynolds number effects. In the case of $\psi < 0$, however, a limiter must be placed on the Cauchy number in order to prevent the characteristic drag coefficient exceeding its initial value of $C_{d\chi} A_{p0}$ when there is no deformation, i.e. $Ca = \max(1, Ca)$.
+Physically, Eq.~\eqref{eq:cauchy-CdAp} represents the magnitude ($Ca$) and rate ($\psi$) of the reconfiguration that flexible objects experience in fluid flows, through the reduction in the characteristic drag coefficient from its initial `rigid' value ($C_{d0} A_{p0}$) with increasing velocity. It is also applicable to rigid bodies, since when $\psi = 0$ there will be no variation in the characteristic drag coefficient, assuming independence of Reynolds number effects. In the case of $\psi < 0$, however, a limiter must be placed on the Cauchy number in order to prevent the characteristic drag coefficient exceeding its initial value of $C_{d0} A_{p0}$ when there is no deformation, i.e. $Ca = \max(1, Ca)$.
 
 Replacing the characteristic drag coefficient in Eq.~\eqref{eq:classical-drag} with the relationship defined in Eq.~\eqref{eq:cauchy-CdAp}, we thus arrive at the new `Cauchy model' for predicting the aero- and hydro-dynamic drag force exerted on flexible vegetation:
 %
 \begin{equation}
-F = \frac{1}{2} \rho C_{d\chi} A_{p0} Ca^{\psi/2} U^2
+F = \frac{1}{2} \rho C_{d0} A_{p0} Ca^{\psi/2} U^2
 \label{eq:cauchy-drag}
 \end{equation}
