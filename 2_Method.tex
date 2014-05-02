@@ -145,7 +145,9 @@ C_d A_p = C_{d0} A_{p0} Ca^{\psi/2}
 %
 where $C_{d0}$ is taken to be species-specific, similarly to $C_{d\chi}$ in Eq.~\eqref{eq:form-factor-chi}. The Vogel exponent is also thought to be species-specific \citep{Jarvela-04a, Aberle-12, Aberle-13}.
 
-Physically, Eq.~\eqref{eq:cauchy-CdAp} represents the magnitude ($Ca$) and rate ($\psi$) of the reconfiguration that flexible objects experience in fluid flows, through the reduction in the characteristic drag coefficient from its initial `rigid' value ($C_{d0} A_{p0}$) with increasing velocity. It is also applicable to rigid bodies, since when $\psi = 0$ there will be no variation in the characteristic drag coefficient, assuming independence of Reynolds number effects. In the case of $\psi < 0$, however, a limiter must be placed on the Cauchy number in order to prevent the characteristic drag coefficient exceeding its initial value of $C_{d0} A_{p0}$ when there is no deformation, i.e. $Ca = \max(1, Ca)$.
+Physically, Eq.~\eqref{eq:cauchy-CdAp} represents the magnitude ($Ca$) and rate ($\psi$) of the reconfiguration that flexible objects experience in fluid flows, through the reduction in the characteristic drag coefficient from its initial `rigid' value ($C_{d0} A_{p0}$) with increasing velocity. It is also applicable to rigid bodies, since when $\psi = 0$ there will be no variation in the characteristic drag coefficient, assuming independence of Reynolds number effects.
+
+It should be noted that, since a Cauchy number of less than unity indicates that there is no deformation or reconfiguration by definition \citep{Blevins-90, Cermak-98, Chakrabarti-02}, a limiter is placed on the Cauchy number in order to prevent the characteristic drag coefficient exceeding its initial value of $C_{d0} A_{p0}$ when the drag force exerted does not exceed the bending resistance of the object, i.e. $Ca = \max(1, Ca)$.
 
 Replacing the characteristic drag coefficient in Eq.~\eqref{eq:classical-drag} with the relationship defined in Eq.~\eqref{eq:cauchy-CdAp}, we thus arrive at the new `Cauchy model' for predicting the aero- and hydro-dynamic drag force exerted on flexible vegetation:
 %
