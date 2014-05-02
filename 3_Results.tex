@@ -66,7 +66,9 @@ Utilizing the specimens' physical properties from Table~\ref{tab:specimen-proper
 \label{fig:cauchy-pred-EI25}
 \end{figure}
 
-The close agreement between the predicted and measured drag forces is evident in Fig.~\ref{fig:cauchy-pred-EI25}, for both the foliated and defoliated specimens. This agreement is quantified in Table~\ref{tab:cauchy-error}, which presents the average error for each of the species. It also includes the average error for a rigid drag force model where the effects of reconfiguration are ignored, i.e. $\psi = 0$. The comparison between the Cauchy and rigid models is useful as rigid approximations are often used to represent vegetation in numerical modelling studies \citep{Stoesser-03, Gao-11, Zhang-13}.
+The close agreement between the predicted and measured drag forces is evident in Fig.~\ref{fig:cauchy-pred-EI25}, for both the foliated and defoliated specimens. Given the large sample sizes for the foliated specimens, this thus shows that using species-specific values for both the rigid drag coefficients and the Vogel exponents is a valid approach. It is important to note that, apart from the measurable physical properties in Table~\ref{tab:specimen-properties}, these are the only additional parameters that are required in the current model.
+
+The accuracy of the model's predictions is quantified in Table~\ref{tab:cauchy-error}, which presents the average error for each of the species. It also includes the average error for a rigid drag force model where the effects of reconfiguration are ignored, i.e. $\psi = 0$. The comparison between the Cauchy and rigid models is useful as rigid approximations are often used to represent vegetation in numerical modelling studies \citep{Stoesser-03, Gao-11, Zhang-13}.
 
 \begin{table}[htb]
 \caption{Average percentage errors $\epsilon_{\%}$ for the Cauchy and rigid drag force models' predictions for the foliated and defoliated Hydralab specimens. The number of data points $N$ used to calculate the average errors is also given.}
@@ -85,7 +87,7 @@ The close agreement between the predicted and measured drag forces is evident in
 \label{tab:cauchy-error}
 \end{table}
 
-It can be seen from Table~\ref{tab:cauchy-error} that the Cauchy model proposed here represents an order of magnitude improvement over a rigid approximation, thus highlighting the unsuitability of such approximations when modelling flexible vegetation. The new model is also considerably more accurate than the one presented by \cite{Whittaker-13}, where the average error was around \SI{45}{\percent}.
+It can be seen from Table~\ref{tab:cauchy-error} that the Cauchy model proposed here (Eq.~\ref{eq:cauchy-drag}) represents an order of magnitude improvement over a rigid approximation, thus highlighting the unsuitability of such approximations when modelling flexible vegetation. The new model is also considerably more accurate than the one defined in Eq.~\eqref{eq:cauchy-drag-old}, for which the average error was around \SI{45}{\percent} for the same specimens \cite{Whittaker-13}.
 
 The predictions for the defoliated specimens appear to be more accurate than those for the foliated specimens. This is most likely due to the small sample sizes used to determine the species-specific values for the defoliated specimens and thus the species-averaged values better reflect the individual specimens.
 
