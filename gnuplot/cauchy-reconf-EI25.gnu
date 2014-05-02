@@ -19,7 +19,6 @@ set datafile separator ","
 
 # Functions for data fitting
 RHO = 1000
-min(x,y) = (x < y ? x : y)
 
 specimen(i) = system(sprintf("awk -F, 'NR == 1 {print $%i}' %s", i, FU_DATA))
 params(S) = (CD = Cd(S), AP = Ap(S), H = h(S), W = w(S), EI_25 = ei(S))
