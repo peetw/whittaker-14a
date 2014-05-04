@@ -26,7 +26,7 @@ set pointsize 0.6
 set key bottom left Left reverse box lw 0.5 height 0.3 width 1 samplen 3 font ",16"
 set bmargin 2.75
 
-set output "../images/cauchy-reconf-EI25.pdf"
+set output "../images/fig-1-cauchy-reconf.pdf"
 set multiplot layout 1,2
 
 

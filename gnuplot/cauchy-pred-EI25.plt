@@ -24,7 +24,7 @@ set style data points
 set pointsize 0.6
 set key left Left reverse box lw 0.5 height 0.3 width 1 samplen 3 font ",16"
 
-set output "../images/cauchy-pred-EI25.pdf"
+set output "../images/fig-2-cauchy-pred.pdf"
 set multiplot layout 1,2
 
 # Functions
