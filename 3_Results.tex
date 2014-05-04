@@ -42,31 +42,31 @@ It is also interesting to note that the rigid drag coefficients calculated here 
 
 The lower values for $C_{d\chi}$ calculated in those studies are most likely a result of the fact that the full velocity range is used to derive $C_{d\chi}$ from Eq.~\eqref{eq:form-factor-chi}, whereas only the initial velocity is required in Eq.~\eqref{eq:rigid-Cd}. As a consequence, $C_{d\chi}$ may be more difficult to compare across experimental studies as it is dependent on both the lower and upper velocities achieved during experimental testing, whereas $C_{d0}$ is only dependent on the lower velocity.
 
-The calculation of an initial, rigid drag coefficient also allows the dependence of the specimens' reconfiguration on the main stem flexural rigidity to be investigated, as the values for $C_{d0}$ from the Hydralab specimens can be substituted into Eq.~\eqref{eq:reconfiguration}. The variation in reconfiguration number with Cauchy number (Eq.~\ref{eq:cauchy-number}) for the foliated and defoliated specimens is plot in Fig.~\ref{fig:cauchy-reconf-EI25}. Apart from $C_{d0}$, all other physical properties are taken from Table~\ref{tab:specimen-properties}.
+The calculation of an initial, rigid drag coefficient also allows the dependence of the specimens' reconfiguration on the main stem flexural rigidity to be investigated, as the values for $C_{d0}$ from the Hydralab specimens can be substituted into Eq.~\eqref{eq:reconfiguration}. The variation in reconfiguration number with Cauchy number (Eq.~\ref{eq:cauchy-number}) for the foliated and defoliated specimens is plot in Fig.~\ref{fig:fig-1-cauchy-reconf}. Apart from $C_{d0}$, all other physical properties are taken from Table~\ref{tab:specimen-properties}.
 
 \begin{figure}[htb]
 \centering
 \includegraphics{fig-1-cauchy-reconf}
 \caption{Variation in reconfiguration number with the Cauchy number for the: (a) foliated; and (b) defoliated Hydralab specimens.}
-\label{fig:cauchy-reconf-EI25}
+\label{fig:fig-1-cauchy-reconf}
 \end{figure}
 
-From Fig.~\ref{fig:cauchy-reconf-EI25} it can be seen that the variation follows the expected behaviour, i.e. that the drag force on the specimens only deviates away from the rigid approximation once the specimens begin to reconfigure ($Ca > 1$). This thus suggests that the parameterization of the vegetative Cauchy number in Eq.~\eqref{eq:cauchy-number} is valid.
+From Fig.~\ref{fig:fig-1-cauchy-reconf} it can be seen that the variation follows the expected behaviour, i.e. that the drag force on the specimens only deviates away from the rigid approximation once the specimens begin to reconfigure ($Ca > 1$). This thus suggests that the parameterization of the vegetative Cauchy number in Eq.~\eqref{eq:cauchy-number} is valid.
 
-In the previous section, it was assumed that the relationship between the reconfiguration number and the Cauchy number follows a power law, with that power being equivalent to $\psi / 2$. For the region where the specimens are reconfiguring ($Ca > 1$), it can be seen from Fig.~\ref{fig:cauchy-reconf-EI25} that the relationship between $\mathcal{R}$ and $Ca$ does indeed follow a power law.
+In the previous section, it was assumed that the relationship between the reconfiguration number and the Cauchy number follows a power law, with that power being equivalent to $\psi / 2$. For the region where the specimens are reconfiguring ($Ca > 1$), it can be seen from Fig.~\ref{fig:fig-1-cauchy-reconf} that the relationship between $\mathcal{R}$ and $Ca$ does indeed follow a power law.
 
 Although the Vogel exponent $\psi$ was originally formulated to investigate regions of high deformation \citep{Vogel-84}, it has since been determined from the full force-velocity range in many studies involving flexible vegetation \citep{Aberle-12, Jalonen-13a, Vastila-13}. This is mainly due to the subjectivity of specifying lower or upper cut-off velocities. In this study, therefore, Vogel exponents are calculated from a power-law regression analysis using the full force-velocity range ($R^2 > 0.97$). The resulting species-averaged values are summarized in Table~\ref{tab:model-params}. Discussion and comparison of the Vogel exponent values to those in the literature can be found in \cite{Whittaker-13}.
 
-Utilizing the specimens' physical properties from Table~\ref{tab:specimen-properties} and the species-averaged drag coefficients and Vogel exponents from Table~\ref{tab:model-params}, the Cauchy model according to Eq.~\eqref{eq:cauchy-drag} can now be employed to predict the drag force for each of the Hydralab specimens. The resulting drag forces are plot against the measured drag forces in Fig.~\ref{fig:cauchy-pred-EI25}, for each of the foliated and defoliated specimens.
+Utilizing the specimens' physical properties from Table~\ref{tab:specimen-properties} and the species-averaged drag coefficients and Vogel exponents from Table~\ref{tab:model-params}, the Cauchy model according to Eq.~\eqref{eq:cauchy-drag} can now be employed to predict the drag force for each of the Hydralab specimens. The resulting drag forces are plot against the measured drag forces in Fig.~\ref{fig:fig-2-cauchy-pred}, for each of the foliated and defoliated specimens.
 
 \begin{figure}[htb]
 \centering
 \includegraphics{fig-2-cauchy-pred}
 \caption{Drag force as predicted using the Cauchy model for the: (a) foliated; and (b) defoliated Hydralab specimens.}
-\label{fig:cauchy-pred-EI25}
+\label{fig:fig-2-cauchy-pred}
 \end{figure}
 
-The close agreement between the predicted and measured drag forces is evident in Fig.~\ref{fig:cauchy-pred-EI25}, for both the foliated and defoliated specimens. Given the large sample sizes for the foliated specimens, this thus shows that using species-specific values for both the rigid drag coefficients and the Vogel exponents is a valid approach. It is important to note that, apart from the measurable physical properties in Table~\ref{tab:specimen-properties}, these are the only additional parameters that are required in the current model.
+The close agreement between the predicted and measured drag forces is evident in Fig.~\ref{fig:fig-2-cauchy-pred}, for both the foliated and defoliated specimens. Given the large sample sizes for the foliated specimens, this thus shows that using species-specific values for both the rigid drag coefficients and the Vogel exponents is a valid approach. It is important to note that, apart from the measurable physical properties in Table~\ref{tab:specimen-properties}, these are the only additional parameters that are required in the current model.
 
 The accuracy of the model's predictions is quantified in Table~\ref{tab:cauchy-error}, which presents the average error for each of the species. It also includes the average error for a rigid drag force model where the effects of reconfiguration are ignored, i.e. $\psi = 0$. The comparison between the Cauchy and rigid models is useful as rigid approximations are often used to represent vegetation in numerical modelling studies \citep{Stoesser-03, Gao-11, Zhang-13}.
 
@@ -91,16 +91,16 @@ It can be seen from Table~\ref{tab:cauchy-error} that the Cauchy model proposed 
 
 The predictions for the defoliated specimens appear to be more accurate than those for the foliated specimens. This is most likely due to the small sample sizes used to determine the species-specific values for the defoliated specimens and thus the species-averaged values better reflect the individual specimens.
 
-In order to validate the Cauchy approach, the model is applied to the independent force-velocity data for the willow and poplar branches from the LWI experiments. The physical properties for the specimens are taken from Table~\ref{tab:LWI-specimens}, while the species-averaged rigid drag coefficients and Vogel exponents are taken to be the same as those determined for the foliated willow and poplar Hydralab specimens (Table~\ref{tab:model-params}). The resulting drag force predictions and average errors are presented in Fig.~\ref{fig:LWI-cauchy-pred} and Table~\ref{tab:LWI-cauchy-error}, respectively. Average errors for drag forces obtained through a rigid approximation (i.e. $\psi = 0$) are also included for reference in Table~\ref{tab:LWI-cauchy-error}.
+In order to validate the Cauchy approach, the model is applied to the independent force-velocity data for the willow and poplar branches from the LWI experiments. The physical properties for the specimens are taken from Table~\ref{tab:LWI-specimens}, while the species-averaged rigid drag coefficients and Vogel exponents are taken to be the same as those determined for the foliated willow and poplar Hydralab specimens (Table~\ref{tab:model-params}). The resulting drag force predictions and average errors are presented in Fig.~\ref{fig:fig-3-LWI-cauchy-pred} and Table~\ref{tab:LWI-cauchy-error}, respectively. Average errors for drag forces obtained through a rigid approximation (i.e. $\psi = 0$) are also included for reference in Table~\ref{tab:LWI-cauchy-error}.
 
 \begin{figure}[htb]
 \centering
 \includegraphics{fig-3-LWI-cauchy-pred}
 \caption{Drag force as predicted using the Cauchy model for the: (a) partially submerged; and (b) fully submerged LWI specimens.}
-\label{fig:LWI-cauchy-pred}
+\label{fig:fig-3-LWI-cauchy-pred}
 \end{figure}
 
-From Fig.~\ref{fig:LWI-cauchy-pred} it can be seen that there is excellent agreement between the Cauchy model and the measured drag forces for the fully submerged branches. Indeed, the average errors for the Cauchy model in this case are in the range of \SIrange{6.6}{11.1}{\percent}, which represents a substantial increase in accuracy over the rigid approximation ($\epsilon = $\SIrange{116}{255}{\percent}).
+From Fig.~\ref{fig:fig-3-LWI-cauchy-pred} it can be seen that there is excellent agreement between the Cauchy model and the measured drag forces for the fully submerged branches. Indeed, the average errors for the Cauchy model in this case are in the range of \SIrange{6.6}{11.1}{\percent}, which represents a substantial increase in accuracy over the rigid approximation ($\epsilon = $\SIrange{116}{255}{\percent}).
 
 \begin{table}[htb]
 \caption{Average percentage errors $\epsilon_{\%}$ for the Cauchy and rigid drag force models' predictions for the partially and fully submerged LWI specimens.}
