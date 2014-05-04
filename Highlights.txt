@@ -1,1 +1,5 @@
-http://www.elsevier.com/journal-authors/highlights
+Cauchy number can determine magnitude of flexible vegetations' reconfiguration
+Vogel exponent provides useful measure of the rate at which reconfiguration occurs
+A drag force model incorporating these parameters is developed and presented
+The model is shown to be valid for full-scale riparian trees
+The model is validated against an independent, branch-scale data set
