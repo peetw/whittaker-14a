@@ -21,7 +21,8 @@ GNU_DEP = .depend
 
 # Submission directory and files
 SUB_DIR = submission
-SUB_PS := $(MAIN_SRC:.tex=.ps)
+SUB_TAR = $(SUB_DIR)/LaTeX.tar.gz
+SUB_SRC := $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) elsarticle.cls
 
 # Non-file targets
 .PHONY: all submission clean clean-pdf clean-extra clean-all
@@ -45,9 +46,13 @@ $(GNU_OUT):
 	cd $(shell dirname $<) && $(GNUPLOT) $(shell basename $<) 2>/dev/null
 
 # Organize files ready for submission to journal
-submission: $(SUB_PS)
+submission: $(SUB_TAR)
+
+$(SUB_TAR): $(SUB_SRC) $(MAIN_PDF)
 	@mkdir -p $(SUB_DIR)
-	cp $(SUB_PS) $(GNU_PDF) $(SUB_DIR)
+	cp $(SUB_SRC) $(SUB_DIR)
+	cd $(SUB_DIR) && tar -czf ../$@ *.* --remove-files
+	cp $(MAIN_PDF) $(SUB_DIR)
 
 # Compile PS file for submission
 $(SUB_PS): $(TEX_SRC) $(GNU_PDF)
