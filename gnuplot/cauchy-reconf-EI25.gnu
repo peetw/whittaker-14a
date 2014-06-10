@@ -7,7 +7,7 @@
 # Filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
 PH_DATA = "../data/physical-properties.csv"
-CD_DATA = "../data/~Cd-quasi-stiff.csv"
+CD_DATA = "../data/~Cd-rigid.csv"
 RES_FOL = "../data/~cauchy-reconf-EI25-fol.csv"
 RES_DEFOL = "../data/~cauchy-reconf-EI25-defol.csv"
 

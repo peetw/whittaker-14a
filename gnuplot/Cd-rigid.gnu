@@ -7,7 +7,7 @@
 # Set filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
 PH_DATA = "../data/physical-properties.csv"
-RESULTS = "../data/~Cd-quasi-stiff.csv"
+RESULTS = "../data/~Cd-rigid.csv"
 
 # CSV input
 set datafile separator comma
@@ -43,7 +43,7 @@ do for [i=1:156:5] {
 		# Get projected area
 		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s | sed 's/NULL/NaN/'", SPECIMEN, PH_DATA)))
 
-		# Calculate quasi-stiff drag coefficient
+		# Calculate rigid drag coefficient
 		CD_FOL = sprintf("%.4f", 2.0 * F / (RHO * AP * U**2))
 	}
 
@@ -67,7 +67,7 @@ do for [i=1:156:5] {
 		# Get projected area
 		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5}' %s | sed 's/NULL/NaN/'", SPECIMEN, PH_DATA)))
 
-		# Calculate quasi-stiff drag coefficient
+		# Calculate rigid drag coefficient
 		CD_DEFOL = sprintf("%.4f", 2.0 * F / (RHO * AP * U**2))
 	}
 

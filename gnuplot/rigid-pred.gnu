@@ -7,7 +7,7 @@
 # Filenames and variables
 FU_DATA = "../data/F-vs-U.csv"
 PH_DATA = "../data/physical-properties.csv"
-CD_DATA = "../data/~Cd-quasi-stiff.csv"
+CD_DATA = "../data/~Cd-rigid.csv"
 
 TMP = "tmp.dat"
 HEADER = "# F_meas (N),F_pred (N),err (%)"
