@@ -24,6 +24,9 @@ SUB_DIR = submission
 SUB_TAR = $(SUB_DIR)/LaTeX.tar.gz
 SUB_SRC := $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) elsarticle.cls
 
+# Ensure make runs in serial (parallel build breaks gnuplot dependencies)
+.NOTPARALLEL:
+
 # Non-file targets
 .PHONY: all submission clean clean-pdf clean-extra clean-all
 
