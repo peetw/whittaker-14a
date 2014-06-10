@@ -21,18 +21,9 @@ set datafile separator comma
 RHO = 1000
 max(x,y) = (x > y ? x : y)
 
-specimen(i) = system(sprintf("awk -F, 'NR == 1 {print $%i}' %s", i, FU_DATA))
-params(S) = (CD = Cd(S), AP = Ap(S), H = h(S), W = w(S), EI = ei(S), E = vogel(S))
-Ap(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s", S, PH_DATA)))
-h(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2}' %s", S, PH_DATA)))
-w(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3}' %s", S, PH_DATA)))
-ei(S) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6}' %s", S, PH_DATA)))
-Cd(S) = (substr(S,1,1) eq "P" ? POPULUS_CD_mean : SALIX_CD_mean)
-vogel(S) = (substr(S,1,1) eq "P" ? POPULUS_VOGEL_mean : SALIX_VOGEL_mean)
-
 Ca(U) = max(1, (RHO * U**2 * AP * H * W) / EI)
 
-F(i,U) = (params(specimen(i)), 0.5 * RHO * CD * AP * Ca(U)**(E/2) * U**2)
+F(U) = 0.5 * RHO * CD * AP * Ca(U)**(E/2) * U**2
 
 error(meas,pred) = 100 * abs(meas - pred) / meas
 
@@ -51,7 +42,23 @@ stats CD_DATA index 2 u 2 name "SALIX_CD" nooutput
 
 # Calculate model error
 set table RESULTS
-splot for [i=1:11:2] FU_DATA u i+1:(F(i,column(i))):(error(column(i+1),F(i,column(i)))) t specimen(i)
+do for [i = 1:11:2] {
+	# Get specimen name
+	S = system(sprintf("awk -F, 'NR == 1 {print $%i; exit}' %s", i, FU_DATA))
+
+	# Get physical properties
+	H = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2; exit}' %s", S, PH_DATA)))
+	W = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
+	AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4; exit}' %s", S, PH_DATA)))
+	EI = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6; exit}' %s", S, PH_DATA)))
+
+	# Get Vogel exponent and rigid drag coefficient
+	E = (substr(S,1,1) eq "P" ? POPULUS_VOGEL_mean : SALIX_VOGEL_mean)
+	CD = (substr(S,1,1) eq "P" ? POPULUS_CD_mean : SALIX_CD_mean)
+
+	# Calculate model error
+	splot FU_DATA u i+1:(F(column(i))):(error(column(i+1),F(column(i)))) t S
+}
 unset table
 
 # Format output file
