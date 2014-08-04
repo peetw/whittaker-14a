@@ -23,7 +23,7 @@ set datafile separator comma
 RHO = 1000
 max(x,y) = (x > y ? x : y)
 
-Ca(U) = max(1, (RHO * U**2 * AP * H * W) / EI_25)
+Ca(U) = max(1, (RHO * U**2 * AP * H**2) / EI_25)
 
 F(U) = 0.5 * RHO * CD * AP * Ca(U)**(E/2) * U**2
 
@@ -56,9 +56,8 @@ do for [i = 1:156:5] {
 		S eq "S3" || S eq "S4" || S eq "S8" || S eq "S10" || S eq "S11" || S eq "S12") {
 		# Get physical properties
 		H = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2; exit}' %s", S, PH_DATA)))
-		W = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
-		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4; exit}' %s", S, PH_DATA)))
-		EI_25 = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6; exit}' %s", S, PH_DATA)))
+		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
+		EI_25 = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5; exit}' %s", S, PH_DATA)))
 
 		# Get Vogel exponent and rigid drag coefficient
 		E = (substr(S,1,1) eq "A" ? ALNUS_VOGEL_mean : (substr(S,1,1) eq "P" ? POPULUS_VOGEL_mean : SALIX_VOGEL_mean))
@@ -98,9 +97,8 @@ do for [i = 1:156:5] {
 	if (S eq "A1" || S eq "P1" || S eq "S2") {
 		# Get physical properties
 		H = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2; exit}' %s", S, PH_DATA)))
-		W = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
-		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5; exit}' %s", S, PH_DATA)))
-		EI_25 = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6; exit}' %s", S, PH_DATA)))
+		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4; exit}' %s", S, PH_DATA)))
+		EI_25 = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5; exit}' %s", S, PH_DATA)))
 
 		# Get Vogel exponent and rigid drag coefficient
 		E = (substr(S,1,1) eq "A" ? ALNUS_VOGEL_mean : (substr(S,1,1) eq "P" ? POPULUS_VOGEL_mean : SALIX_VOGEL_mean))

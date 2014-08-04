@@ -21,7 +21,7 @@ set datafile separator comma
 RHO = 1000
 max(x,y) = (x > y ? x : y)
 
-Ca(U) = max(1, (RHO * U**2 * AP * H * W) / EI)
+Ca(U) = max(1, (RHO * U**2 * AP * H**2) / EI)
 
 F(U) = 0.5 * RHO * CD * AP * Ca(U)**(E/2) * U**2
 
@@ -48,9 +48,8 @@ do for [i = 1:11:2] {
 
 	# Get physical properties
 	H = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2; exit}' %s", S, PH_DATA)))
-	W = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
-	AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4; exit}' %s", S, PH_DATA)))
-	EI = real(system(sprintf("awk -F, '$1 == \"%s\" {print $6; exit}' %s", S, PH_DATA)))
+	AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
+	EI = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5; exit}' %s", S, PH_DATA)))
 
 	# Get Vogel exponent and rigid drag coefficient
 	E = (substr(S,1,1) eq "P" ? POPULUS_VOGEL_mean : SALIX_VOGEL_mean)

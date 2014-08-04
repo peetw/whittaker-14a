@@ -46,7 +46,7 @@ do for [i = 1:156:5] {
 		S eq "P2" || S eq "P3" || S eq "P4" || \
 		S eq "S1" || S eq "S3" || S eq "S4" || S eq "S5" || S eq "S6" || S eq "S7" || S eq "S8" || S eq "S9" || S eq "S10" || S eq "S11" || S eq "S12") {
 		# Get physical properties
-		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4; exit}' %s", S, PH_DATA)))
+		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3; exit}' %s", S, PH_DATA)))
 
 		# Get rigid drag coefficient
 		CD = (substr(S,1,1) eq "A" ? ALNUS_CD_mean : (substr(S,1,1) eq "P" ? POPULUS_CD_mean : SALIX_CD_mean))
@@ -79,7 +79,7 @@ do for [i = 1:156:5] {
 	# Only run for specimens without missing data
 	if (S eq "A1" || S eq "P1" || S eq "S1" || S eq "S2") {
 		# Get physical properties
-		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5; exit}' %s", S, PH_DATA)))
+		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4; exit}' %s", S, PH_DATA)))
 
 		# Get rigid drag coefficient
 		CD = (substr(S,1,1) eq "A" ? ALNUS_CD_mean : (substr(S,1,1) eq "P" ? POPULUS_CD_mean : SALIX_CD_mean))

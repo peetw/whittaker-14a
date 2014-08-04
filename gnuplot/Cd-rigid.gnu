@@ -41,7 +41,7 @@ do for [i=1:156:5] {
 		U = STATS_pos_min_y
 
 		# Get projected area
-		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s | sed 's/NULL/NaN/'", SPECIMEN, PH_DATA)))
+		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $3}' %s | sed 's/NULL/NaN/'", SPECIMEN, PH_DATA)))
 
 		# Calculate rigid drag coefficient
 		CD_FOL = sprintf("%.4f", 2.0 * F / (RHO * AP * U**2))
@@ -65,7 +65,7 @@ do for [i=1:156:5] {
 		U = STATS_pos_min_y
 
 		# Get projected area
-		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $5}' %s | sed 's/NULL/NaN/'", SPECIMEN, PH_DATA)))
+		AP = real(system(sprintf("awk -F, '$1 == \"%s\" {print $4}' %s | sed 's/NULL/NaN/'", SPECIMEN, PH_DATA)))
 
 		# Calculate rigid drag coefficient
 		CD_DEFOL = sprintf("%.4f", 2.0 * F / (RHO * AP * U**2))
