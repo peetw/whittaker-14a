@@ -28,10 +28,14 @@ SUB_SRC := $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) elsarticle.cls
 .NOTPARALLEL:
 
 # Non-file targets
-.PHONY: all submission clean clean-pdf clean-extra clean-all
+.PHONY: all force submission clean clean-pdf clean-extra clean-all
 
 # Default target
 all: $(MAIN_PDF)
+
+# Force compilation of main PDF
+force:
+	$(LATEXMK) -f -g -pdf -pdflatex="pdflatex --shell-escape %O %S" $(MAIN_SRC)
 
 # Compile main PDF
 $(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF)
