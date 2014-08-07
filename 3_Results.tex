@@ -4,7 +4,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The drag force model proposed here (Eq.~\ref{eq:cauchy-drag}) depends on a number of the vegetation's physical properties, including the height, width and projected area in still air; the diameter and elastic modulus of the main stem; and the species-specific drag coefficient and Vogel exponent. With the exception of the elastic modulus, for which values may be readily taken from existing literature in lieu of direct measurements \citep{McBurney-62, Winandy-94, FPL-10, Shmulsky-11}, only the species-specific drag coefficient and Vogel exponent cannot be determined from a simple site survey.
+The drag force model proposed here (Eq.~\ref{eq:cauchy-drag}) depends on a number of the vegetation's physical properties, including the undeflected height; projected area in still air; the diameter and elastic modulus of the main stem; and the species-specific drag coefficient and Vogel exponent. With the exception of the elastic modulus, for which values may be readily taken from existing literature in lieu of direct measurements \citep{McBurney-62, Winandy-94, FPL-10, Shmulsky-11}, only the species-specific drag coefficient and Vogel exponent cannot be determined from a simple site survey.
 
 It is hoped that eventually sufficient data will have been collected that these may also be taken from the literature. At present, however, drag force data for full-scale trees and other flexible vegetation is scarce. Therefore, before applying the model to the two data sets, species-specific values for $C_{d0}$ and $\psi$ are determined using the experimental data from the Hydralab study.
 
@@ -75,13 +75,16 @@ The accuracy of the model's predictions is quantified in Table~\ref{tab:cauchy-e
 \centering
 \sisetup{table-format=2.1}
 \begin{footnotesize}
-\begin{tabular}{lSS[table-format=2]S[table-format=3.1]S[table-format=3]SS[table-format=2]S[table-format=3.1]S[table-format=3]}
+\begin{tabular}{lSS[table-format=2]SS[table-format=2]S[table-format=3.1]S[table-format=3]}
 \toprule
- & \multicolumn{2}{c}{Cauchy (fol.)} & \multicolumn{2}{c}{Rigid (fol.)} & \multicolumn{2}{c}{Cauchy (defol.)} & \multicolumn{2}{c}{Rigid (defol.)} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
-{Species} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
-\textit{A. glutinosa} & 29.4 & 39 & 195.9 & 39 & 7.4 & 10 & 115 & 10 \\
-\textit{P. nigra} & 34.6 & 28 & 224.5 & 28 & 8 & 8 & 82.8 & 8 \\
-\textit{S. alba} & 18.3 & 54 & 255.9 & 101 & 26.8 & 11 & 220.7 & 23 \\ \bottomrule
+ & \multicolumn{2}{c}{Current} & \multicolumn{2}{c}{Previous \citep{Whittaker-13}} & \multicolumn{2}{c}{Rigid} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+{Species} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
+\textit{A. glutinosa} (fol.) & 17.4 & 39 & 36.6 & 33 & 195.9 & 39 \\
+\textit{A. glutinosa} (defol.) & 10.1 & 10 & 43 & 28 & 115 & 10 \\
+\textit{P. nigra} (fol.) & 22.9 & 28 & {-} & {-} & 224.5 & 28 \\
+\textit{P. nigra} (defol.) & 17.6 & 8 & {-} & {-} & 82.8 & 8 \\
+\textit{S. alba} (fol.) & 24.3 & 54 & 47.5 & 88 & 255.9 & 101 \\
+\textit{S. alba} (defol.) & 32.9 & 11 & 42.7 & 136 & 220.7 & 23 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:cauchy-error}
@@ -100,7 +103,7 @@ In order to validate the Cauchy approach, the model is applied to the independen
 \label{fig:fig-3-LWI-cauchy-pred}
 \end{figure}
 
-From Fig.~\ref{fig:fig-3-LWI-cauchy-pred} it can be seen that there is excellent agreement between the Cauchy model and the measured drag forces for the fully submerged branches. Indeed, the average errors for the Cauchy model in this case are in the range of \SIrange{6.6}{11.1}{\percent}, which represents a substantial increase in accuracy over the rigid approximation ($\epsilon = $\SIrange{116}{255}{\percent}).
+From Fig.~\ref{fig:fig-3-LWI-cauchy-pred} it can be seen that there is excellent agreement between the Cauchy model and the measured drag forces for the fully submerged branches. Indeed, the average errors for the Cauchy model in this case are in the range of \SIrange{6.8}{12}{\percent}, which represents a substantial increase in accuracy over the rigid approximation ($\epsilon = $\SIrange{116}{255}{\percent}).
 
 \begin{table}[htb]
 \caption{Average percentage errors $\epsilon_{\%}$ for the Cauchy and rigid drag force models' predictions for the partially and fully submerged LWI branches.}
@@ -111,14 +114,14 @@ From Fig.~\ref{fig:fig-3-LWI-cauchy-pred} it can be seen that there is excellent
 \toprule
  & \multicolumn{2}{c}{Partially sub.} & \multicolumn{2}{c}{Fully sub.} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5}
 {Specimen} & {Cauchy $\epsilon_{\%}$} & {Rigid $\epsilon_{\%}$} & {Cauchy $\epsilon_{\%}$} & {Rigid $\epsilon_{\%}$} \\ \midrule
-WN & 60.2 & 152 & 11.1 & 255 \\
-PN & 47.3 & 101 & 8.1 & 116 \\
-PA & 50.6 & 117 & 6.6 & 142 \\ \bottomrule
+WN & 20 & 152 & 12 & 255 \\
+PN & 17.9 & 101 & 8.5 & 116 \\
+PA & 18 & 117 & 6.8 & 142 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:LWI-cauchy-error}
 \end{table}
 
-The model appears to be somewhat less accurate when applied to the partially submerged branches, where the average errors range from \SIrange{47.3}{60.2}{\percent}. Although the gradient of the force-velocity curve is well-captured for the partially submerged condition, the over-prediction of the drag force by both the Cauchy and rigid models suggests that the initial, rigid drag coefficients may have been over-estimated. This is most likely a result of the fact that the drag coefficients were taken from the Hydralab data where the specimens were fully submerged.
+The model appears to be somewhat less accurate when applied to the partially submerged branches, where the average errors range from \SIrange{17.9}{20}{\percent}. Although the gradient of the force-velocity curve is well-captured for the partially submerged condition, the over-prediction of the drag force by both the Cauchy and rigid models suggests that the initial, rigid drag coefficients may have been slightly over-estimated. This is most likely a result of the fact that the drag coefficients were taken from the Hydralab data where the specimens were fully submerged.
 
-It is expected that the inability of the flow to circulate over the top of the branches in the partially submerged case would alter the pressure distribution and thus the drag coefficients. However, despite using the fully submerged drag coefficients, the Cauchy model still represents a fairly considerable improvement over the rigid approximation ($\epsilon = $\SIrange{101}{152}{\percent}).
+It is expected that the inability of the flow to circulate over the top of the branches in the partially submerged case would alter the pressure distribution and thus the drag coefficients. However, despite using the fully submerged drag coefficients, the Cauchy model still represents a considerable improvement over the rigid approximation ($\epsilon = $\SIrange{101}{152}{\percent}).
