@@ -139,11 +139,11 @@ Physically, Eq.~\eqref{eq:cauchy-CdAp} represents the magnitude ($Ca$) and rate 
 
 It should be noted that, since a Cauchy number of less than unity indicates that there is no deformation or reconfiguration by definition \citep{Blevins-90, Cermak-98, Chakrabarti-02}, a limiter must be placed on the Cauchy number in Eq.~\eqref{eq:cauchy-CdAp}, i.e. $Ca = \max(1, Ca)$. This prevents the characteristic drag coefficient deviating away from its initial rigid value of $C_{d0} A_{p0}$ when the drag force exerted on an object is not great enough to overcome the object's bending resistance and cause reconfiguration.
 
-Replacing the characteristic drag coefficient in Eq.~\eqref{eq:classical-drag} with the relationship defined in Eq.~\eqref{eq:cauchy-CdAp}, we thus arrive at the new `Cauchy model' for predicting the aero- and hydro-dynamic drag force exerted on flexible vegetation:
+Replacing the characteristic drag coefficient in Eq.~\eqref{eq:classical-drag} with the relationship defined in Eq.~\eqref{eq:cauchy-CdAp}, we thus arrive at the new `Cauchy model' for predicting the hydrodynamic drag force exerted on flexible vegetation:
 %
 \begin{equation}
 F = \frac{1}{2} \rho C_{d0} A_{p0} Ca^{\psi/2} U^2
 \label{eq:cauchy-drag}
 \end{equation}
 
-One of the main advantages of this model compared to the one described by Eq.~\eqref{eq:cauchy-drag-old} is that the lumped empirical coefficient $K$ has been divided into its more physically correct constituent terms, namely the rigid drag coefficient and initial projected area. In addition, the parameterization of the Cauchy number is now more suitable and contains parameters that are easier to measure in practice.
+One of the main advantages of this model compared to the one described by Eq.~\eqref{eq:cauchy-drag-old} is that the lumped empirical coefficient $K$ has been divided into its more physically correct constituent terms, namely the rigid drag coefficient and initial projected area. This removes the dependence on empirical relationships for $K$ and allows the model to be more general in application. In addition, the parameterization of the Cauchy number is now more physically correct and no longer requires the vegetation's volume, which is typically impractical to measure \textit{in situ}.
